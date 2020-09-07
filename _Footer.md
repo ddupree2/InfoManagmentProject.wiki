@@ -1,6 +1,7 @@
 # **Product Backlog**
   **Priority 1**
-     * create patient records
+     
+* create patient records
      * create appointments
 
   **Priority 2**
