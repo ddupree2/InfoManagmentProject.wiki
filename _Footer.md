@@ -2,26 +2,26 @@
   **Priority 1**
      
 * create patient records
-     * create appointments
+* create appointments
 
   **Priority 2**
-    * order tests
-    * record when tests are performed
-    * view visit info
+* order tests
+* record when tests are performed
+* view visit info
 
   **Priority 3**
-    * store vitals
-    * store diagnosis
-    * bookkeeping
+* store vitals
+* store diagnosis
+* bookkeeping
 
   **Priority 4**
-    * search for patient
-    * view appointment info
+* search for patient
+* view appointment info
 
   **Priority 5**
-     * log in
-     * edit appointment details
-     * edit visit info
+* log in
+* edit appointment details
+* edit visit info
 
 ## **User Stories**
 
