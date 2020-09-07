@@ -1,24 +1,24 @@
 # **Product Backlog**
-  **Priority 1**
+**Priority 1**
      
 * create patient records
 * create appointments
 
-  **Priority 2**
+**Priority 2**
 * order tests
 * record when tests are performed
 * view visit info
 
-  **Priority 3**
+**Priority 3**
 * store vitals
 * store diagnosis
 * bookkeeping
 
-  **Priority 4**
+**Priority 4**
 * search for patient
 * view appointment info
 
-  **Priority 5**
+**Priority 5**
 * log in
 * edit appointment details
 * edit visit info
