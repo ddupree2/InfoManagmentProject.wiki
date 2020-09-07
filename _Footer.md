@@ -17,6 +17,7 @@
 **Priority 4**
 * search for patient
 * view appointment info
+* query records
 
 **Priority 5**
 * log in
