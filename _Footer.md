@@ -23,6 +23,7 @@
 * log in
 * edit appointment details
 * edit visit info
+* pose queries
 
 ## **User Stories**
 
