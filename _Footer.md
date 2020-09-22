@@ -46,5 +46,5 @@
 15. As a nurse, I want to be able to edit the visit information, so that I can keep the patients records up to date.
 16. As an administrator, I want to be able to login, so that I can monitor the system.
 17. As an administrator, I want to be able to pose queries, so that I can view results related to those queries.
-18. As an administrator, I want to be able to delete accidental entries, so that the system only has record of actual patient visits.
+18. As an administrator, I want to be able to delete accidental entries, so that the system only contains records of actual patient visits.
 
