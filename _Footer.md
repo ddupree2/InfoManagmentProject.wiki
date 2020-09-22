@@ -7,6 +7,7 @@
 **Priority 2**
 * order tests
 * record when tests are performed
+* record results of tests
 * view visit info
 
 **Priority 3**
@@ -37,12 +38,13 @@
 7. As a nurse, I want to be able to enter ordered tests, so that the tests performed can be viewed later.
 8. As a nurse, I want to be able to enter diagnoses, so that an accurate treatment can be posed later.
 9. As a nurse, I want to be able to enter when tests were performed, so that it can be viewed later.
-10. As a nurse, I want to be able to search for a patient, so that I can view their information.
-11. As a nurse, I want to be able to view a patient’s appointment information, so that I can see when their appointment is.
-12. As a nurse, I want to be able to edit the details of an appointment, so that I can reschedule or make changes for a patient if need be.
-13. As a nurse, I want to be able to view the visit information, so that I can know what the patient has already had done in their visits.
-14. As a nurse, I want to be able to edit the visit information, so that I can keep the patients records up to date.
-15. As an administrator, I want to be able to login, so that I can monitor the system.
-16. As an administrator, I want to be able to pose queries, so that I can view results related to those queries.
-17. As an administrator, I want to be able to delete accidental entries, so that the system only has record of actual patient visits.
+10.As a nurse, I want to be able to enter the results of test, so that a patient can be notified of normal and abnormal results.
+11. As a nurse, I want to be able to search for a patient, so that I can view their information.
+12. As a nurse, I want to be able to view a patient’s appointment information, so that I can see when their appointment is.
+13. As a nurse, I want to be able to edit the details of an appointment, so that I can reschedule or make changes for a patient if need be.
+14. As a nurse, I want to be able to view the visit information, so that I can know what the patient has already had done in their visits.
+15. As a nurse, I want to be able to edit the visit information, so that I can keep the patients records up to date.
+16. As an administrator, I want to be able to login, so that I can monitor the system.
+17. As an administrator, I want to be able to pose queries, so that I can view results related to those queries.
+18. As an administrator, I want to be able to delete accidental entries, so that the system only has record of actual patient visits.
 
