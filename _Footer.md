@@ -38,7 +38,7 @@
 7. As a nurse, I want to be able to enter ordered tests, so that the tests performed can be viewed later.
 8. As a nurse, I want to be able to enter diagnoses, so that an accurate treatment can be posed later.
 9. As a nurse, I want to be able to enter when tests were performed, so that it can be viewed later.
-10.As a nurse, I want to be able to enter the results of test, so that a patient can be notified of normal and abnormal results.
+10. As a nurse, I want to be able to enter the results of test, so that a patient can be notified of normal and abnormal results.
 11. As a nurse, I want to be able to search for a patient, so that I can view their information.
 12. As a nurse, I want to be able to view a patient’s appointment information, so that I can see when their appointment is.
 13. As a nurse, I want to be able to edit the details of an appointment, so that I can reschedule or make changes for a patient if need be.
