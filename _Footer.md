@@ -13,7 +13,7 @@
 **Priority 3**
 * store vitals
 * store diagnosis
-* bookkeeping
+* View records between 2 dates.
 
 **Priority 4**
 * search for patient
@@ -47,4 +47,4 @@
 16. As an administrator, I want to be able to login, so that I can monitor the system.
 17. As an administrator, I want to be able to pose queries, so that I can view results related to those queries.
 18. As an administrator, I want to be able to delete accidental entries, so that the system only contains records of actual patient visits.
-
+19. As an administrator, I want to be able to view a record of visits between 2 dates, so that I can compare records.
